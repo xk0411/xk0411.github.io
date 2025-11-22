@@ -1,0 +1,23 @@
+.title-img{ width: 1600px;
+height: auto;
+margin-bottom: 10px;}
+.ziti{font-size: 24px;}
+.buttom{display: block;  right: 40px;bottom: 40px;width: 150px;height: 50px;
+background-color: #0078d7;color: #fff;border: none;font-size: 22px;
+cursor: pointer;transition:background-color 0.2s;margin-left: auto;}
+
+.check{position: relative;width: 80%;margin: 20px auto;}
+.img1{width: 100%;border-radius: 8px}
+.computer {
+       position: absolute;
+       top: 35%;
+       left: 40%;
+       width: 40%;
+       height: 30%;
+       cursor: pointer;background: rgba(255, 0, 0, 0.2);}
+	   .phone{position: absolute;
+       top: 75%;
+       left: 65%;
+       width: 15%;
+       height: 20%;
+       cursor: pointer;}
